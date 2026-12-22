@@ -30,12 +30,12 @@ helper + watchdog, triggers (app/process/AC/display/schedule), CLI +
   and `Package.swift` for SwiftPM compile checks / `swift test`.
 - Unit tests live in `Tests/CaffeinatedTests/` (duration parsing,
   command/URL parsing, schedule triggers, formatting).
-- CI (`.github/workflows/build.yml`) builds and tests on macOS.
+- No CI/workflows in this repo by design: builds are manual, on a Mac.
 - **Authoring environment caveat:** code may be written in environments
   with no Swift/Xcode toolchain. Changes from such an environment are
   statically audited only, never compile-verified. State proven vs.
   untested plainly; never claim a build compiles when it has not been
-  compiled. On-device verdicts come from a Mac build / CI.
+  compiled. On-device verdicts come from a manual Mac build.
 
 ## Architecture
 

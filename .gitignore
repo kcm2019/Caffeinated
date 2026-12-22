@@ -1,0 +1,16 @@
+# Build output
+build/
+DerivedData/
+.build/
+*.app
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+
+# macOS
+.DS_Store
+
+# Editor / tooling
+.swiftpm/
